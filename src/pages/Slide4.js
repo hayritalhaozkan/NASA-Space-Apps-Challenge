@@ -6,14 +6,12 @@ const Slide4 = () => {
     <div className="slide">
       
       <BeforeAfterSlider
-        beforeImage="/static/yangin_before.jpeg"
-        afterImage="/static/yangin_after.jpeg"
+        beforeImage="/static/tsunami_before.jpeg"
+        afterImage="/static/tsunami after.jpeg"
         />
-
-        <p style={{ marginTop: '20px', fontSize: '1em', color: '#666' }}>
-        
+      <p style={{ marginTop: '20px', fontSize: '1em', color: '#666' }}>
+       
       </p>
-      
     </div>
   );
 };

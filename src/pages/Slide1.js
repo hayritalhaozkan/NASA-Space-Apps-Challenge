@@ -6,7 +6,7 @@ const Slide1 = () => {
       <h1>Verileri Nasıl Elde Ediyoruz?</h1>
       
       <img 
-        src="/static/sar.jpeg" 
+        src="/static/sar.png" 
         alt="Açıklama" 
         style={{
           maxWidth: '80%',

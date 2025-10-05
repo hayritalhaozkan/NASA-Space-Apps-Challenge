@@ -1,18 +1,23 @@
 import React from 'react';
-import BeforeAfterSlider from '../components/BeforeAfterSlider';
 
 const Slide3 = () => {
   return (
     <div className="slide">
+      <h2>Zaman Serisi Analizi Neden Önemlidir?</h2>
       
-      <BeforeAfterSlider
-        beforeImage="/static/tsunami_before.jpeg"
-        afterImage="/static/tsunami after.jpeg"
-        />
-      <p style={{ marginTop: '20px', fontSize: '1em', color: '#666' }}>
-       
-      </p>
-    </div>
+      <img 
+        src="/static/zaman.png" 
+        alt="Açıklama" 
+        style={{
+          maxWidth: '80%',
+          maxHeight: '60vh',
+          objectFit: 'contain',
+          borderRadius: '10px',
+          boxShadow: '0 10px 25px rgba(0, 0, 0, 0.2)'
+        }}
+      />
+          
+  </div>
   );
 };
 
